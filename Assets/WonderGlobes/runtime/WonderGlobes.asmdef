@@ -1,0 +1,5 @@
+{
+    "name": "WonderGlobes",
+    "rootNamespace": "WonderGlobes",
+    "references": ["Unity.InputSystem", "UnityEngine.UI"]
+}

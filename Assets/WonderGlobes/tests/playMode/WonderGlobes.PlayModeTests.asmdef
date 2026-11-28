@@ -1,0 +1,5 @@
+{
+    "name": "WonderGlobes.PlayModeTests",
+    "references": ["WonderGlobes", "UnityEngine.UI"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

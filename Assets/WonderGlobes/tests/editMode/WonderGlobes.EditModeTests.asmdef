@@ -1,0 +1,6 @@
+{
+    "name": "WonderGlobes.EditModeTests",
+    "references": ["WonderGlobes"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
